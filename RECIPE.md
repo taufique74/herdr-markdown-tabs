@@ -2,6 +2,8 @@
 
 ⌘-click a Markdown path in a Herdr terminal to open a rendered, editable tab in the same space.
 
+![Markdown Tabs in Herdr Desktop](preview.png)
+
 ## What you see
 
 The toolbar shows the file path and **Preview**, **Edit**, **Split**, **Reload** and **Save** controls. Split shows the editor and preview side by side.
